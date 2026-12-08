@@ -2,7 +2,7 @@
 # FinSight Distribution & Consumer Products Ltd.
 
 ## Financial Analytics Using Power BI
-
+![FinSight Power BI Dashboard](FinSight-Dashboard.png)
 ### Project Overview
 This project demonstrates the use of Power BI to analyse the financial performance of FinSight Distribution & Consumer Products Ltd., a fictional Nigerian FMCG distribution company.
 
