@@ -1,8 +1,5 @@
 # Excel Projects
 
-This folder contains my practical Excel data analytics projects and assignments.
-# Excel Projects
-
 This section showcases my practical experience using Microsoft Excel for data cleaning, analysis, reporting and visualisation.
 
 ## Skills Demonstrated
